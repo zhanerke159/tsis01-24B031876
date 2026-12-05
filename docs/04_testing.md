@@ -6,9 +6,9 @@ Test list with steps, expected and actual results: [`tests.csv`](tests.csv). Evi
 18 tests defined; 10 executed so far, 10 PASS, 0 FAIL. Tests marked "not run yet" in the table below are still open and must be filled in `tests.csv` only after I really run them.
 
 ## Automated checks
-Playwright with Chromium on the three site files (script: `docs/evidence/automated_check.py`, output: `docs/evidence/automated_check_output_2026-12-05.json`). Checked at 375 px and 1280 px: language switching kk/ru/en (html lang, title, empty text blocks, aria-pressed), language remembered after reload, no horizontal scrolling, eight `data-section` blocks, images without alt, external links over HTTPS, no `http://` in the page, no script errors.
+Playwright with Chromium on the three site files (script: `docs/evidence/automated_check.py`, output: `docs/evidence/automated_check_output_2026-12-06.json`). Checked at 375 px and 1280 px: language switching kk/ru/en (html lang, title, empty text blocks, aria-pressed), language remembered after reload, no horizontal scrolling, eight `data-section` blocks, images without alt, external links over HTTPS, no `http://` in the page, no script errors.
 
-Limitation: the files were rebuilt from the text I pasted into the chat, with decorative icons left out and a compact version of the CSS, so these results show behaviour, not the exact look. The 375 px check still has to be repeated on a real phone (T-10).
+The check was run on the three files of `src/` as committed in the repository (the downloaded repository archive), so the results describe the real submitted code. The 375 px check still has to be repeated on a real phone (T-10).
 
 ## Manual tests
 - T-13: I opened the deployed site on desktop in Kazakh over HTTPS; Kazakh letters displayed correctly (screenshot of 2026-12-05 13:59).

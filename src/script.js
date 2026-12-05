@@ -43,7 +43,7 @@ const translations = {
             webTitle: "Веб-жоба",
             webDesc: "Веб-бағдарламалау бойынша оқу жобам.",
             mlTitle: "Машиналық оқыту бойынша аралық жұмыс",
-            mlDesc: "Машиналық оқыту пәніндегі аралық жұмыстың Jupyter дәптері.",
+            mlDesc: "Машиналық оқыту курсы бойынша аралық жұмысымның Jupyter дәптері.",
             viewCode: "Кодты көру"
         },
         plans: {
@@ -107,7 +107,7 @@ const translations = {
             webTitle: "Веб-проект",
             webDesc: "Учебный проект по веб-разработке.",
             mlTitle: "Промежуточная работа по машинному обучению",
-            mlDesc: "Ноутбук Jupyter с промежуточной работой по машинному обучению.",
+            mlDesc: "Jupyter-ноутбук с моей промежуточной работой по курсу машинного обучения.",
             viewCode: "Посмотреть код"
         },
         plans: {
@@ -137,7 +137,7 @@ const translations = {
             intro: "About",
             education: "Education",
             subjects: "Subjects",
-            activities: "Activities",
+            activities: "Hobbies",
             projects: "Projects",
             plans: "Plans",
             contact: "Contact"
@@ -171,7 +171,7 @@ const translations = {
             webTitle: "Web project",
             webDesc: "A study project in web development.",
             mlTitle: "Machine learning midterm notebook",
-            mlDesc: "A Jupyter notebook with my machine learning midterm work.",
+            mlDesc: "A Jupyter notebook from the midterm assignment of my machine learning course.",
             viewCode: "View code"
         },
         plans: {

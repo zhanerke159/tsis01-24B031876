@@ -12,7 +12,7 @@ Asked Claude to check my site files against the requirements. Claude ran an auto
 My message: the three file contents (index.html, script.js, style.css) pasted into the chat, after "проверь" and the repository link.
 
 ## Complete response
-(Claude also ran the browser check in the sandbox; the output is in docs/evidence/automated_check_output_2026-12-05.json. The chat message that reported the result:)
+(Claude also ran the browser check in the sandbox; the output is in docs/evidence/automated_check_output_2026-12-06.json. The chat message that reported the result:)
 
 Я проверил присланный код и сделал `tests.csv`. В нём 18 тестов, все 9 критериев AC покрыты. Девять тестов я реально прогнал, остальные девять оставил пустыми, потому что их можете выполнить только вы.
 
@@ -32,13 +32,13 @@ My message: the three file contents (index.html, script.js, style.css) pasted in
 - Пункт меню «Хобби» и заголовок «Хобби и достижения» называются немного по-разному, но это мелочь.
 
 ## Output used
-The test list (18 tests, every AC covered), the check script and its output (docs/evidence/automated_check.py and automated_check_output_2026-12-05.json); 9 tests marked PASS.
+The test list (18 tests, every AC covered), the check script and its output (docs/evidence/automated_check.py and automated_check_output_2026-12-06.json); 9 tests marked PASS.
 
 ## Problems found
-GitHub did not allow automated access to my repository pages, so Claude could not read src/ directly. Claude rebuilt the files from the pasted text, with the decorative icons left out and a compact version of the CSS, so the result shows behaviour but not the exact appearance of the page.
+GitHub did not allow automated access to my repository pages, so Claude first rebuilt the files from the text I pasted into the chat (simplified, so only behaviour could be judged). Later I uploaded the repository archive and Claude repeated the same automated check on the real files of `src/`; the result was the same and is the one saved in `docs/evidence/`.
 
 ## Changes made
 Tests that need a real phone or other people stay open in tests.csv until I run them; T-17 was done with a friend (iPhone, Safari).
 
 ## Verification sources
-automated_check_output_2026-12-05.json; my own opening of the site on desktop (screenshot) and a friend's test on iPhone Safari.
+automated_check_output_2026-12-06.json; my own opening of the site on desktop (screenshot) and a friend's test on iPhone Safari.

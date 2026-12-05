@@ -1,0 +1,81 @@
+{
+ "375": {
+  "kk": {
+   "lang": "kk",
+   "title": "Жанерке Манапалы — Портфолио",
+   "empty_i18n": 0,
+   "hscroll": false,
+   "pressed": [
+    "kk"
+   ]
+  },
+  "ru": {
+   "lang": "ru",
+   "title": "Жанерке Манапалы — Портфолио",
+   "empty_i18n": 0,
+   "hscroll": false,
+   "pressed": [
+    "ru"
+   ]
+  },
+  "en": {
+   "lang": "en",
+   "title": "Zhanerke Manapaly — Portfolio",
+   "empty_i18n": 0,
+   "hscroll": false,
+   "pressed": [
+    "en"
+   ]
+  },
+  "remember_kk_after_reload": "kk",
+  "errors": []
+ },
+ "1280": {
+  "kk": {
+   "lang": "kk",
+   "title": "Жанерке Манапалы — Портфолио",
+   "empty_i18n": 0,
+   "hscroll": false,
+   "pressed": [
+    "kk"
+   ]
+  },
+  "ru": {
+   "lang": "ru",
+   "title": "Жанерке Манапалы — Портфолио",
+   "empty_i18n": 0,
+   "hscroll": false,
+   "pressed": [
+    "ru"
+   ]
+  },
+  "en": {
+   "lang": "en",
+   "title": "Zhanerke Manapaly — Portfolio",
+   "empty_i18n": 0,
+   "hscroll": false,
+   "pressed": [
+    "en"
+   ]
+  },
+  "remember_kk_after_reload": "kk",
+  "errors": []
+ },
+ "sections": [
+  "intro",
+  "education",
+  "subjects",
+  "activities",
+  "projects",
+  "plans",
+  "contact",
+  "privacy"
+ ],
+ "imgs_no_alt": 0,
+ "hrefs": [
+  "https://github.com/zhanerke159/Web-project",
+  "https://github.com/zhanerke159/ML/blob/main/Midterm%20ML.ipynb",
+  "https://github.com/zhanerke159"
+ ],
+ "http_insecure": false
+}

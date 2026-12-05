@@ -16,5 +16,5 @@ What it includes:
 I removed the old starter files that the site no longer used, and verified the page structure and the code's syntax. To publish, just upload the three files to your web host.
 Create multilingual static portfolio site
 Version 1 at Dec 03 8:45 PM
-![alt text](image.png)
-![alt text](image-1.png)
+![alt text](bolt_first_output_1.png)
+![alt text](bolt_first_output_2.png)
