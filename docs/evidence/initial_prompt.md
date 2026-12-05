@@ -1,0 +1,13 @@
+Build a personal portfolio website for a university student as a STATIC site: plain HTML, CSS and vanilla JavaScript only. No React, no build step, no backend, no npm packages. Output must be an index.html plus style.css and script.js that can be uploaded to a web host as-is.
+OWNER: Zhanerke Manapaly, third-year student, School of Information Technology and Engineering, Kazakh-British Technical University (KBTU).
+LANGUAGES: Kazakh (kk), Russian (ru), English (en). Default is English. Put all text in one JS object (translations) and render it with data-i18n attributes. Three buttons on every page: data-testid="lang-kk", data-testid="lang-ru", data-testid="lang-en". Switching must update <html lang>, <title>, the meta description and all visible text, and remember the choice in localStorage inside try/catch. Mark the active button with aria-pressed.
+SECTIONS (one page, each as <section> with the data-section attribute and an id):
+
+intro: name + one-sentence introduction
+education: KBTU, School of IT and Engineering, 3rd year. Previous school: "not published on this site"
+subjects: Flutter; Programming Principles; Algorithms and Data Structures (ADS)
+activities: hobbies are drawing and reading books. Achievements: "none listed yet"
+projects: two cards with links: Web project https://github.com/zhanerke159/Web-project and Machine learning midterm notebook https://github.com/zhanerke159/ML/blob/main/Midterm%20ML.ipynb
+plans: wants to build a career in software and technology and be successful in her field
+contact: only GitHub https://github.com/zhanerke159
+privacy: short statement: only chosen details are published; no phone, address, grades or documents; no visitor data collected TECHNICAL RULES: <meta charset="utf-8">, viewport meta, meaningful title. Semantic HTML (header, nav, main, section, footer). All images need alt text (use no images unless needed). No horizontal scrolling at 375px width. Visible keyboard focus, good contrast, respect prefers-reduced-motion. Navigation links wrap on mobile; do not hide the language buttons. All external URLs must be https. No lorem ipsum, no invented facts, no fake achievements, no placeholder text, no unused code. DESIGN: clean, minimal, readable, one accent color, light and dark mode via prefers-color-scheme. One subtle load animation at most. Write all Kazakh and Russian text carefully and naturally. Do not ask me questions; make reasonable choices and build it.+
