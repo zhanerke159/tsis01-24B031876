@@ -1,6 +1,6 @@
 # T1 – Requirements baseline and Agile plan
 
-Owner: Zhanerke Manapaly (24B031876). Group: _fill in_.
+Owner: Zhanerke Manapaly (24B031876). Group: Tue, 13 - 16.
 Machine-readable requirements: [`requirements.csv`](requirements.csv).
 
 ## Audience and goals

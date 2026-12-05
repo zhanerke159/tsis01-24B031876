@@ -1,4 +1,8 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+URL: https://24b031876.freedev.app
+Commit: <paste the full 40-character SHA from: git rev-parse v1.0>
+Test credentials: not required
 Known limitations:
+- Single-page site with no login, contact form or photos
+- Achievements and previous school are intentionally not published
+- English is the default language; the chosen language is remembered only in the visitor's browser
+- InfinityFree free hosting adds ?i=1 to the address on first visit and the new domain needed several minutes before it opened
