@@ -6,3 +6,5 @@ Known limitations:
 - Achievements and previous school are intentionally not published
 - English is the default language; the chosen language is remembered only in the visitor's browser
 - InfinityFree free hosting adds ?i=1 to the address on first visit and the new domain needed several minutes before it opened
+- The Bolt project page requires a Bolt login; the link in the submission is the Bolt-published copy. The main site is on InfinityFree
+ 

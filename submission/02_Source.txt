@@ -1,2 +1,2 @@
 Repository: https://github.com/zhanerke159/tsis01-24B031876
-Vibe platform project: https://
+Vibe platform (Bolt, published copy of the site; the project page needs a Bolt login): https://student-portfolio-we-oo83.bolt.host

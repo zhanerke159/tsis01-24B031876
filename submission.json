@@ -6,7 +6,7 @@
   "repo_url": "https://github.com/zhanerke159/tsis01-24B031876",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt",
-  "vibe_project_url": "",
+  "vibe_project_url": "https://student-portfolio-we-oo83.bolt.host",
   "languages": [
     "kk",
     "ru",
@@ -17,6 +17,7 @@
     "Single-page site with no login, contact form or photos",
     "Achievements and previous school are intentionally not published",
     "English is the default language; the chosen language is remembered only in the visitor's browser",
-    "InfinityFree free hosting adds ?i=1 to the address on first visit and the new domain needed several minutes before it opened"
+    "InfinityFree free hosting adds ?i=1 to the address on first visit and the new domain needed several minutes before it opened",
+    "The Bolt project page requires a Bolt login; the link given is the Bolt-published copy of the site. The main site is on InfinityFree"
   ]
 }
