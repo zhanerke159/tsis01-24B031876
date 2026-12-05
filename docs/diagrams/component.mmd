@@ -1,0 +1,20 @@
+flowchart LR
+    subgraph Browser
+        HTML["index.html<br/>semantic sections with data-section and data-i18n"]
+        CSS["style.css<br/>layout, colors, dark mode, reduced motion"]
+        JS["script.js"]
+    end
+    subgraph JS_parts["script.js parts"]
+        TR["translations object<br/>kk / ru / en"]
+        SW["language switcher"]
+        OBS["IntersectionObserver<br/>reveal and nav highlight"]
+    end
+    LS[("localStorage<br/>language only")]
+    HOST["InfinityFree htdocs<br/>HTTPS"]
+    HTML --> CSS
+    HTML --> JS
+    JS --> TR
+    JS --> SW
+    JS --> OBS
+    SW <--> LS
+    HOST --> HTML

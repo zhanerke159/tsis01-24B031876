@@ -1,1 +1,38 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch the site language between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,Switching language updates html lang the page title the meta description and all visible text,high,1
+FR-03,FR,,Home section shows the owner's name and a short introduction,high,1
+FR-04,FR,,Education section shows KBTU the School of Information Technology and Engineering and the study year,high,1
+FR-05,FR,,Subjects section lists Flutter Programming Principles and Algorithms and Data Structures,medium,1
+FR-06,FR,,Activities section shows hobbies and states honestly when no achievements are listed,medium,1
+FR-07,FR,,Projects section links to the Web project and the Machine Learning midterm notebook on GitHub,high,1
+FR-08,FR,,Plans section describes the owner's future career plans,medium,1
+FR-09,FR,,Contact section offers the GitHub profile as the only contact method,high,1
+FR-10,FR,,Privacy section states which details are published and that no visitor data is collected,high,1
+FR-11,FR,,The site remembers the language the visitor selected,low,2
+FR-12,FR,,The navigation highlights the section currently in view,low,2
+NFR-01,NFR,,Responsiveness: no horizontal scrolling on a 375 px wide screen,high,1
+NFR-02,NFR,,Accessibility: every image has alt text controls are keyboard focusable and text meets WCAG AA contrast,high,1
+NFR-03,NFR,,Privacy: the site and repository contain no phone number home address grades documents or secrets,high,1
+NFR-04,NFR,,Security: every page and asset is served over HTTPS and uses no external scripts,high,1
+NFR-05,NFR,,Performance: the site is static and its three files total under 100 KB,medium,1
+NFR-06,NFR,,Maintainability: all translatable text is in one JavaScript object and no unused files are shipped in src,medium,1
+NFR-07,NFR,,Usability: a visitor changes language with one click and the selected language is visibly marked,medium,1
+NFR-08,NFR,,Motion: animations are disabled when the visitor prefers reduced motion,medium,2
+NFR-09,NFR,,Translation quality: Kazakh Russian and English text is reviewed by the owner for accuracy and consistent terms,high,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian so that I understand it,high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh so that I can use my native language,high,1
+US-03,US,FR-04,As a recruiter I want to see the owner's university and major so that I can judge her background,high,1
+US-04,US,FR-07,As a visitor I want to open the owner's projects so that I can see evidence of her skills,high,1
+US-05,US,FR-10,As a visitor I want to read a privacy statement so that I know what personal data is shown,high,1
+US-06,US,FR-11,As a returning visitor I want my language remembered so that I do not choose it again,low,2
+US-07,US,FR-12,As a mobile visitor I want to see which section I am in so that I do not get lost,low,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian and html lang is ru",high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all visible text is Kazakh and html lang is kk",high,1
+AC-03,AC,US-01,"Given any language, When I select EN, Then all visible text is English and html lang is en",high,1
+AC-04,AC,US-03,"Given the education section, When I read it, Then it names KBTU and the School of Information Technology and Engineering",high,1
+AC-05,AC,US-04,"Given the projects section, When I click a project link, Then the matching GitHub page opens over HTTPS",high,1
+AC-06,AC,US-05,"Given the privacy section, When I read it in any language, Then it says no phone address grades or documents are shown",high,1
+AC-07,AC,US-06,"Given I selected KK, When I reload the page, Then the site opens in Kazakh",low,2
+AC-08,AC,US-07,"Given I scroll to the projects section, When it is in view, Then its navigation link is highlighted",low,2
+AC-09,AC,US-02,"Given a 375 px wide screen, When I open the home page in any language, Then the page has no horizontal scrolling",high,1

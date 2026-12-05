@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser page (index.html)
+    participant S as script.js
+    participant L as localStorage
+    V->>B: Open site
+    B->>S: Load script
+    S->>L: Read saved language (try/catch)
+    L-->>S: kk, ru, en or nothing
+    S->>B: Render text in saved or default (en) language
+    V->>B: Click lang-kk / lang-ru / lang-en
+    B->>S: Language selected
+    S->>B: Update html lang, title, meta description, data-i18n text, aria-pressed
+    S->>L: Save language (try/catch)
