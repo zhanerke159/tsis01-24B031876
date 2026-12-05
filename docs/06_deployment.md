@@ -18,7 +18,7 @@
 |---|---|
 | Opens over HTTPS on desktop | Yes (T-13, screenshot) |
 | Kazakh text and Cyrillic letters | Displayed correctly in KK |
-| RU and EN on the hosted site | _fill in after T-14_ |
+| RU and EN on the hosted site | Top of the page displays correctly in both (T-14, screenshots of 2026-12-06 00:20) |
 | Mobile layout | A friend tested on iPhone Safari and said everything works (T-17); real-phone 375 px check T-10 still open |
 | Mobile internet | Did not open on my mobile internet while Wi-Fi worked; cause unknown, to be retested |
 | Links and assets | Three external links over HTTPS; no local assets besides the three files |

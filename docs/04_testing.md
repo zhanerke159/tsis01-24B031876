@@ -3,7 +3,7 @@
 Test list with steps, expected and actual results: [`tests.csv`](tests.csv). Evidence: `docs/evidence/`.
 
 ## Summary
-18 tests defined; 10 executed so far, 10 PASS, 0 FAIL. Tests marked "not run yet" in the table below are still open and must be filled in `tests.csv` only after I really run them.
+18 tests defined; 12 executed so far, 12 PASS, 0 FAIL. Tests marked "not run yet" in the table below are still open and must be filled in `tests.csv` only after I really run them.
 
 ## Automated checks
 Playwright with Chromium on the three site files (script: `docs/evidence/automated_check.py`, output: `docs/evidence/automated_check_output_2026-12-06.json`). Checked at 375 px and 1280 px: language switching kk/ru/en (html lang, title, empty text blocks, aria-pressed), language remembered after reload, no horizontal scrolling, eight `data-section` blocks, images without alt, external links over HTTPS, no `http://` in the page, no script errors.
@@ -13,15 +13,16 @@ The check was run on the three files of `src/` as committed in the repository (t
 ## Manual tests
 - T-13: I opened the deployed site on desktop in Kazakh over HTTPS; Kazakh letters displayed correctly (screenshot of 2026-12-05 13:59).
 - T-17: one friend (Tester A) opened the site on an iPhone in Safari and told me everything works; no problems reported. I did not record timing per task.
-- Open: T-04, T-06, T-08, T-10, T-14, T-15, T-16, T-18.
+- T-04 and T-14 (2026-12-06): I read the education section and the Russian and English versions on the deployed site and kept screenshots.
+- Open: T-06, T-08, T-10, T-15, T-16, T-18.
 
 ## Traceability: acceptance criteria to tests
 | AC | User story | Tests | Result |
 |---|---|---|---|
-| AC-01 | US-01 | T-01, T-14 | T-01: PASS, T-14: not run yet |
+| AC-01 | US-01 | T-01, T-14 | T-01: PASS, T-14: PASS |
 | AC-02 | US-02 | T-02, T-13 | T-02: PASS, T-13: PASS |
 | AC-03 | US-01 | T-03 | T-03: PASS |
-| AC-04 | US-03 | T-04 | T-04: not run yet |
+| AC-04 | US-03 | T-04 | T-04: PASS |
 | AC-05 | US-04 | T-05 | T-05: PASS |
 | AC-06 | US-05 | T-06 | T-06: not run yet |
 | AC-07 | US-06 | T-07 | T-07: PASS |
