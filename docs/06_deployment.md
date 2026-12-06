@@ -24,7 +24,7 @@
 | Links and assets | Three external links over HTTPS; no local assets besides the three files |
 
 ## Screenshots (save in `docs/evidence/`)
-`deployed_kk_desktop.png`, `deployed_kk_desktop.png`, `file_manager.png`, `timeout_error_2026-12-05.png`,` `the InfinityFree File Manager list (hide any credentials), the first timeout error, the Bolt publish message, and the phone test if the tester agrees.
+`deployed_kk_desktop.png`, `file_manager.png`, `timeout_error_2026-12-05.png`, `bolt_published.png`, `tester_a_message.png`. The InfinityFree File Manager list (hide any credentials), the first timeout error, the Bolt publish message, and the phone test if the tester agrees.
 
 ## Hosting limitations
 - The new subdomain needed several minutes before it opened; InfinityFree itself warns that DNS can take up to 72 hours.

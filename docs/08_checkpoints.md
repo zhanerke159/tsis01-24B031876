@@ -20,7 +20,7 @@ No separate live meetings were held. I asked the teacher whether the checkpoints
 
 ## 04 Quality
 - **Prepared:** `tests.csv` with 18 tests covering every acceptance criterion; automated checks (language switching, remembered language, no horizontal scrolling at 375 px, HTTPS links, alt text) with output in `docs/evidence/`.
-- **Status:**  done: 12 of 18 tests run, 12 PASS, 0 FAIL; open: T-06, T-08, T-10, T-15, T-16, T-18. Manual test with another person done (T-17). Agentic review in 05_ai_review.md.
+- **Status:** done: 12 of 18 tests run, 12 PASS, 0 FAIL; open: T-06, T-08, T-10, T-15, T-16, T-18. Manual test with another person done (T-17). Agentic review in 05_ai_review.md.
 - **Feedback:** none received.
 
 ## 05 Launch
