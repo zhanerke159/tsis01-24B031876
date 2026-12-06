@@ -4,8 +4,8 @@
 - Platform: InfinityFree free hosting with a free subdomain (no purchase).
 - Public URL: https://24b031876.freedev.app (HTTPS)
 - Launch date: 2026-12-05
-- Final commit identifier: _fill in after the tag: output of `git rev-parse v1.0`_
-- Release tag: v1.0 _(set after all documents are committed)_
+- Final commit identifier: the commit tagged v1.0 (full 40-character SHA in `submission/04_Demo.txt` and in the submission form)
+- Release tag: v1.0
 
 ## Steps
 1. Created an InfinityFree account and a hosting account with the free subdomain `24b031876.freedev.app`.

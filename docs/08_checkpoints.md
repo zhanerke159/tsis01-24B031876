@@ -1,7 +1,7 @@
 # Supervision checkpoints
 
 ## How the checkpoints were handled
-No separate live meetings were held. I asked the teacher whether the checkpoints are stages for him to review progress or meetings I must arrange. His written answer (date: _fill in_) was that I should fill this file with ideas, architectural solutions and thoughts that fit my situation, and that the checkpoints are for him to review. So each section below records what I prepared at that stage and my reasoning. **No teacher approval or feedback is claimed for any checkpoint.**
+No separate live meetings were held. I asked the teacher whether the checkpoints are stages for him to review progress or meetings I must arrange. His written answer (given in the course chat while I was working on the project) was that I should fill this file with ideas, architectural solutions and thoughts that fit my situation, and that the checkpoints are for him to review. So each section below records what I prepared at that stage and my reasoning. **No teacher approval or feedback is claimed for any checkpoint.**
 
 ## 01 Requirements
 - **Prepared:** `requirements.csv` (12 FR, 9 NFR, 7 US, 9 AC, two iterations) and `01_requirements.md` (audience, scope, exclusions, risks, backlog).

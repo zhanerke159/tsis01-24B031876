@@ -3,7 +3,7 @@
 Test list with steps, expected and actual results: [`tests.csv`](tests.csv). Evidence: `docs/evidence/`.
 
 ## Summary
-18 tests defined; 12 executed so far, 12 PASS, 0 FAIL. Tests marked "not run yet" in the table below are still open and must be filled in `tests.csv` only after I really run them.
+18 tests defined; 12 executed so far, 12 PASS, 0 FAIL. Tests marked "not run yet" in the table below were not run before submission; their result cells in `tests.csv` are empty.
 
 ## Automated checks
 Playwright with Chromium on the three site files (script: `docs/evidence/automated_check.py`, output: `docs/evidence/automated_check_output_2026-12-06.json`). Checked at 375 px and 1280 px: language switching kk/ru/en (html lang, title, empty text blocks, aria-pressed), language remembered after reload, no horizontal scrolling, eight `data-section` blocks, images without alt, external links over HTTPS, no `http://` in the page, no script errors.
