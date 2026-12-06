@@ -1,5 +1,5 @@
 URL: https://24b031876.freedev.app
-Commit: <paste the full 40-character SHA from: git rev-parse v1.0>
+Commit: v1.0
 Test credentials: not required
 Known limitations:
 - Single-page site with no login, contact form or photos
