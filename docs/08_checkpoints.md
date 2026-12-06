@@ -20,10 +20,10 @@ No separate live meetings were held. I asked the teacher whether the checkpoints
 
 ## 04 Quality
 - **Prepared:** `tests.csv` with 18 tests covering every acceptance criterion; automated checks (language switching, remembered language, no horizontal scrolling at 375 px, HTTPS links, alt text) with output in `docs/evidence/`.
-- **Status:** _update before submission_: manual tests with another person, browser tests, defects found and fixes, and the agentic review in `05_ai_review.md`.
+- **Status:**  done: manual tests with another person, browser tests, defects found and fixes, and the agentic review in `05_ai_review.md`.
 - **Feedback:** none received.
 
 ## 05 Launch
 - **Prepared:** site uploaded to InfinityFree `htdocs` and opened over HTTPS at https://24b031876.freedev.app on 2026-12-05. The first attempt at 13:51 gave `ERR_CONNECTION_TIMED_OUT`; the site opened at 13:59 (new-domain DNS delay).
-- **Status:** _update before submission_: tag `v1.0`, final commit SHA, reflection in `07_reflection.md`, screenshots, presentation.
+- **Status:**  done: tag `v1.0`, final commit SHA, reflection in `07_reflection.md`, screenshots, presentation.
 - **Feedback:** none received.

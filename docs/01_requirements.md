@@ -36,8 +36,8 @@ Login or any private area, contact form, database, blog, photos of the owner or 
 User stories US-01 to US-07 and acceptance criteria AC-01 to AC-09 are in `requirements.csv` (Given / When / Then).
 
 ## Iterations
-- **Iteration 1** (_date_): baseline sections, language switching and privacy statement generated in Bolt from the first prompt (`docs/evidence/`).
-- **Iteration 2** (_date_): after my own review of the generated code: removed social-preview tags pointing to the platform's server, corrected Kazakh and Russian wording, added visual design, current-section highlight and reduced-motion handling (FR-11, FR-12, NFR-08, NFR-09).
+- **Iteration 1** (2026-12-03): baseline sections, language switching and privacy statement generated in Bolt from the first prompt (`docs/evidence/`).
+- **Iteration 2** (2026-12-04): after my own review of the generated code: removed social-preview tags pointing to the platform's server, corrected Kazakh and Russian wording, added visual design, current-section highlight and reduced-motion handling (FR-11, FR-12, NFR-08, NFR-09).
 
 ## Changes after teacher checkpoints
 No separate teacher checkpoint meetings were held, so no changes are recorded after a meeting. How the checkpoints were handled is described in `08_checkpoints.md`.
